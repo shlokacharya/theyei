@@ -15,7 +15,7 @@ export default function Recap() {
               Thank you to our 515+ competitors and proctors!{' '}
             </p>
             <p className="mt-2 max-w-md mx-auto text-md text-gray-500 sm:text-lg md:mt-5 md:max-w-3xl">
-              On November 15th, 2026, students from around the world applied their economic 
+              On November 14th, 2026, students from around the world applied their economic 
               knowledge and competed virtually for the chance to earn cash prizes and become 
               Champions of the 8th Annual Econbowl. We loved seeing passionate students growing their economic skills. 
               Whether this is your first time hearing about EconBowl, or if you're already a seasoned competitor, 
