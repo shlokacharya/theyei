@@ -13,7 +13,7 @@ const featured = [
   {
     title: 'EconOlympiad',
     content:
-      'YEI’s Flagship Competition takes place every Spring.  Students compete in small teams to create comprehensive solutions and answer open ended questions. Exclusively available to YEI Members.',
+      'YEI’s Flagship Competition takes place every Spring.  Students compete in small teams to create comprehensive solutions and answer open ended questions. EconOlympiad is open to everyone.',
     href: '/events/econolympiad',
     imgTitle: 'econolympiad',
     subtitle: 'YEI Event',
