@@ -31,7 +31,7 @@ export default function econolympiad() {
       {/* <Agenda /> */}
       {/* <Speaker /> */}
       <FAQs />
-      <Testimonials />
+      {/*<Testimonials /> */}
       <Sponsors />
     </Page>
   )
