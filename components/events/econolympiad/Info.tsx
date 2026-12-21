@@ -125,8 +125,8 @@ export default function Info() {
             video that responds to a provided prompt.
           </p>
           <p className="mt-6 text-xl text-gray-500 leading-8">
-            Professors from the country’s top economics programs will serve as
-            judges.
+            Professors from the country's top economics programs will serve as judges. 
+            Judges for 2027 are TBD, past judges have been from the UChicago and Penn State.
           </p>
 
           {/* <a
