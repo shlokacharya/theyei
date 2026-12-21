@@ -35,7 +35,7 @@ export default function Speaker() {
                     About the Speaker
                   </h1>
                   <p className="mt-3 font-light text-gray-300">
-                    Our featured speaker for the Sixth Annual EconBowl is{' '}
+                    Our featured speaker for the Sixth Annual EconBowl, 2024 is{' '}
                     <b>Christina Brown</b>, assistant professor in economics at
                     UChicago.
                   </p>{' '}
