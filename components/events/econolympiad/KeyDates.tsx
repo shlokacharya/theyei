@@ -11,7 +11,7 @@ import React from 'react'
  */
 const reasons = [
   {
-    title: 'February 15th, 2026',
+    title: 'February 15th, 2027',
     content: (
       <>
         <b>Prompts released (asynchronous).</b>
@@ -31,7 +31,7 @@ const reasons = [
     ),
   },
   {
-    title: 'February 15th, 2026 - May 15th, 2026',
+    title: 'February 15th, 2027 - May 15th, 2027',
     content: (
       <>
         <b>
@@ -56,7 +56,7 @@ const reasons = [
     ),
   },
   {
-    title: 'May 15th, 2026',
+    title: 'May 15th, 2027',
     content: (
       <>
         <b>Upload and submit your video by 11:59pm PST on May 15th.</b>
@@ -81,7 +81,7 @@ const reasons = [
     ),
   },
   {
-    title: 'May 24th, 2026',
+    title: 'May 24th, 2027',
     content: (
       <>
         <b>
