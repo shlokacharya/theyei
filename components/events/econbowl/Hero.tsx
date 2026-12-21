@@ -108,7 +108,7 @@ export default function Hero() {
                   .
                 </p> */}
 
-                <p className="mt-4 italic text-sm text-gray-400 max-w-xl m-auto">
+                {/* <p className="mt-4 italic text-sm text-gray-400 max-w-xl m-auto">
                   <b>
                     Registration will close on November 10, 2026 at 11:59 PST
                     (UTC−8).
@@ -116,6 +116,11 @@ export default function Hero() {
                   The competition will be held on November 14, 9:00 AM PST
                   through Zoom. The Quiz Bowl Round will begin at 4:00 pm PST for 
                   finalists.
+                </p> */}
+                <p className="mt-4 italic text-sm text-gray-400 max-w-xl m-auto">
+                  <b>
+                    Registration will closed for 2026.
+                  </b>{' '}
                 </p>
                 {/*<AnchorLink
                   href="#register"
