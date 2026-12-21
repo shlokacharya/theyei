@@ -48,7 +48,7 @@ const questions = [
   },
   {
     q: 'How are the final scores determined?',
-    a: 'Competitors will have three weeks to work on their video pitch presentation. For top teams, scores from this round will be combined with scores of the debate round to determine the EconOlympiad champions! Otherwise, scores from the presentation round will be used to determine rankings.',
+    a: 'Competitors will have ten weeks to work on their video pitch presentation. For top teams, scores from this round will be combined with scores of the debate round to determine the EconOlympiad champions! Otherwise, scores from the presentation round will be used to determine rankings.',
   },
   {
     q: 'Are there any materials needed to compete?',
