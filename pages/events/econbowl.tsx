@@ -23,7 +23,7 @@ export default function econbowl() {
       <Recap />
       <Recap25 />
       <Speaker />
-      <Prizes />
+      {/* <Prizes /> */}
       <Structure />
       <Schedule />
       <Resources />
