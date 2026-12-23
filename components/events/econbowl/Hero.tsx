@@ -96,7 +96,8 @@ export default function Hero() {
                   economics knowledge in a fast-paced environment. Represent
                   your high school, compete for glory, and win cash prizes! 
                   The numbers next to winning teams' names are their 
-                  team number that were used in the competition.
+                  team number that were used in the competition. 
+                  All winners signed a media release form allowing us to publish their names.
                 </p>
                 {/*<p className="mt-4 italic text-sm text-gray-400 max-w-xl m-auto">
                   Registration for EconBowl will open mid-September. For
