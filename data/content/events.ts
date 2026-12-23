@@ -2,13 +2,13 @@ const events = [
   {
     title: 'EconBowl',
     content:
-      'EconBowl takes place annually, every Fall.  Students compete, in teams of 3-4, for two rounds, one Written Examination and one Quiz Bowl round for over $1500 in prizes. YEI’s EconBowl, allows students who are exploring an interest in economics, to apply their knowledge to help build a stronger network and win prizes and awards.  This day long competition is free and open to all students ages 13-18.',
+      'EconBowl takes place annually, every Fall.  Students compete, in teams of 3-4, for two rounds, one Written Examination and one Quiz Bowl prizes. YEI’s EconBowl, allows students who are exploring an interest in economics, to apply their knowledge to help build a stronger network and win prizes and awards.  This day long competition is free and open to all students ages 13-18.',
     href: '/events/econbowl',
   },
   {
     title: 'EconOlympiad',
     content:
-      'YEI’s flagship competition, EconOlympiad, gives students the opportunity to apply what they’ve learned in a critical thinking and application focused environment. Over 3 weeks, students work to answer free response questions and create complex and in-depth solutions to economic problems in the fields of Macroeconomics, Microeconomics, and Global Trade. EconOlympiad is exclusively available to members of YEI EconClubs and takes place every spring.  ',
+      'YEI’s flagship competition, EconOlympiad, gives students the opportunity to apply what they’ve learned in a critical thinking and application focused environment. Over 3 weeks, students work to answer free response questions and create complex and in-depth solutions to economic problems in the fields of Macroeconomics, Microeconomics, and Global Trade. EconOlympiad takes place every spring.  ',
     href: '/events/econolympiad',
   },
   {
