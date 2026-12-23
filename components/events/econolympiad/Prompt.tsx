@@ -8,7 +8,7 @@ export default function Prompt() {
         <div className="mt-6 pt-5 text-gray-600 text-xl pb-1">
           <div className="flex flex-col md:flex-row md:space-x-6 space-y-6 md:space-y-0 md:justify-center">
             <div className="">
-              <p className="text-xl font-medium mt-4 ml-1 text-gray-700">
+              { /* <p className="text-xl font-medium mt-4 ml-1 text-gray-700">
                 Rising prescription drug prices have led to discussions about
                 using price ceilings, an economic tool that can lower costs for
                 patients but may also lead to reduced supply and/or weaker
@@ -19,6 +19,9 @@ export default function Prompt() {
                 officials from the Department of Health and Human Services, and
                 your presentation should explain the economic impacts of price
                 ceilings, weigh other solutions, and offer a clear path forward.
+              </p> */}
+              <p className="text-xl font-medium mt-4 ml-1 text-gray-700">
+                2027 Prompt TBD.
               </p>
             </div>
             {/* <div className="md:w-1/2">
