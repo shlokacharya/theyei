@@ -5,7 +5,7 @@ const featured = [
   {
     title: 'EconBowl',
     content:
-      'YEI’s Fall Competition, students compete in teams of 3 or 4 for a $1500 Prize Pool.  Competition consists of a Written Exam and Quiz Bowl Rounds. Presented with the Wen & Yung Family Foundation.',
+      'YEI’s Fall Competition, students compete in teams of 3 or 4 for Prizes.  Competition consists of a Written Exam and Quiz Bowl Rounds. Presented with the Wen & Yung Family Foundation.',
     href: '/events/econbowl',
     imgTitle: 'econbowl',
     subtitle: 'YEI Event',
