@@ -8,10 +8,12 @@ export default function Prizes() {
           <h2 className="text-3xl font-extrabold text-white sm:text-4xl">
             2026 Winners
           </h2>
-          <p className="mt-3 text-xl text-indigo-200">
-            52 teams submitted presentations this year!
-            All winners signed a media release form allowing us to publish their names.
-          </p>
+         <p className="mt-3 text-xl text-indigo-200">
+          52 teams submitted presentations this year!
+        </p>
+        <p className="mt-2 text-sm text-indigo-200">
+          All winners signed a media release form allowing us to publish their names.
+        </p>
         </div>
         <dl className="mt-10 text-center sm:max-w-3xl items-center sm:mx-auto sm:grid sm:grid-cols-3 sm:gap-8">
 
