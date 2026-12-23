@@ -10,6 +10,7 @@ export default function Prizes() {
           </h2>
           <p className="mt-3 text-xl text-indigo-200">
             52 teams submitted presentations this year!
+            All winners signed a media release form allowing us to publish their names.
           </p>
         </div>
         <dl className="mt-10 text-center sm:max-w-3xl items-center sm:mx-auto sm:grid sm:grid-cols-3 sm:gap-8">
